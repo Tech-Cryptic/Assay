@@ -1193,6 +1193,11 @@ export interface components {
             route_version: string;
             /** @description The Assay build that produced reports on this server: the release tag, or "dev+<commit>" for a development build (#764). */
             scanner_version?: string;
+            /**
+             * @description The network this server's scans read from by default.
+             * @enum {string}
+             */
+            network?: "pubnet" | "testnet";
         };
         /** @description Monotonically increasing counters since process start; a consumer derives rates from consecutive reads. */
         Metrics: {

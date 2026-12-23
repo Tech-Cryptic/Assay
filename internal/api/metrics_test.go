@@ -240,7 +240,7 @@ func TestMetricsBuildInfoPrometheusForEachServedNetwork(t *testing.T) {
 	srv := NewServer(nil)
 	srv.Networks = map[horizon.Network]*scan.Scanner{
 		horizon.PublicNet: scan.New(),
-		horizon.TestNet:  scan.New(),
+		horizon.TestNet:   scan.New(),
 	}
 
 	rec := httptest.NewRecorder()
